@@ -87,17 +87,13 @@ export default function App() {
           </div>
           <div className="hero-note"><span className="note-dot" /> Open to opportunities</div>
         </div>
-        <div className="hero-art" aria-label="Decorative blush and champagne abstract composition">
-          <div className="art-orbit orbit-one" />
-          <div className="art-orbit orbit-two" />
-          <div className="art-disc" />
-          <div className="art-card">
-            <span className="art-card-kicker">A little about my approach</span>
-            <span className="art-card-title">Reliable by nature.<br /><i>Curious by choice.</i></span>
-            <span className="art-card-rule" />
-            <span className="art-card-foot">ACCURACY · EMPATHY · CONTINUOUS LEARNING</span>
-          </div>
-          <span className="art-sparkle">✳</span>
+        <div className="hero-art">
+          <img
+            className="hero-photo"
+            src="/Kath%20Lavado%20Hero%20post.jpeg"
+            alt="Katherine Joy Lavado in a warm, professional workspace"
+            fetchPriority="high"
+          />
         </div>
         <div className="hero-bottom"><span>BASED IN THE PHILIPPINES</span><span>01 — 05</span></div>
       </section>
