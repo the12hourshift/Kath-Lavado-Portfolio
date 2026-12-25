@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 const skills = [
   'GoHighLevel (GHL)', 'Customer Support', 'Chat Support',
@@ -60,6 +60,34 @@ function Arrow() {
 }
 
 export default function App() {
+  const [formStatus, setFormStatus] = useState('');
+  const [isSending, setIsSending] = useState(false);
+
+  async function handleContactSubmit(event) {
+    event.preventDefault();
+    setFormStatus('');
+    setIsSending(true);
+    const formElement = event.currentTarget;
+    const formData = new FormData(formElement);
+    formData.append('access_key', import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || '');
+    formData.append('subject', 'New portfolio inquiry for Katherine Joy Lavado');
+    formData.append('from_name', 'Katherine Joy Lavado Portfolio');
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: formData });
+      const result = await response.json();
+      if (response.ok && result.success) {
+        formElement.reset();
+        setFormStatus('Thank you! Your message has been sent. Katherine will be in touch.');
+      } else {
+        setFormStatus(result.message || 'Something went wrong. Please try again or email Katherine directly.');
+      }
+    } catch {
+      setFormStatus('We could not send your message right now. Please try again or email Katherine directly.');
+    } finally {
+      setIsSending(false);
+    }
+  }
+
   return (
     <main>
       <header className="site-header">
@@ -102,21 +130,6 @@ export default function App() {
         <div className="section-wrap intro-inner">
           <p>MY WORK IS ROOTED IN</p>
           <div><span>Clear communication</span><b>✳</b><span>Careful execution</span><b>✳</b><span>Dependable support</span></div>
-        </div>
-      </section>
-
-      <section className="workspace-showcase" aria-label="Katherine's workspace">
-        <div className="workspace-image-wrap">
-          <img
-            className="workspace-photo"
-            src="/table%20view%202nd.webp"
-            alt="Katherine working at her desk beside a leafy plant"
-            loading="lazy"
-          />
-        </div>
-        <div className="workspace-caption section-wrap">
-          <p className="eyebrow">A LOOK INTO MY WORKSPACE</p>
-          <p className="workspace-caption-line">A thoughtful space for <em>focused, dependable work.</em></p>
         </div>
       </section>
 
@@ -192,13 +205,38 @@ export default function App() {
         </div>
       </section>
 
-      <section className="contact-section section-wrap" id="contact">
-        <p className="eyebrow">05 / LET’S CONNECT</p>
-        <h2>Have a role in mind?<br /><em>Let’s start a conversation.</em></h2>
-        <p className="contact-intro">For opportunities, collaborations, or inquiries, feel free to reach out.</p>
-        <div className="contact-details">
-          <a href="mailto:katherinejnlavdo@gmail.com"><span>EMAIL</span>katherinejnlavdo@gmail.com <Arrow /></a>
-          <a href="tel:+639565581018"><span>PHONE</span>+63 956 558-1018 <Arrow /></a>
+      <section className="contact-section" id="contact">
+        <div className="contact-layout section-wrap">
+          <div className="contact-photo-wrap">
+            <img className="contact-photo" src="/table%20view%202nd.webp" alt="Katherine's workspace with a laptop and leafy plant" loading="lazy" />
+            <div className="contact-photo-note">A thoughtful space for focused, dependable work.</div>
+          </div>
+          <div className="contact-content">
+            <p className="eyebrow">05 / LET’S CONNECT</p>
+            <h2>Have a role in mind?<br /><em>Let’s start a conversation.</em></h2>
+            <p className="contact-intro">Tell me a little about what you’re looking for. I’d be happy to hear from you.</p>
+            <form className="contact-form" onSubmit={handleContactSubmit}>
+              <div className="form-row">
+                <label>Your name<input type="text" name="name" placeholder="Full name" autoComplete="name" required /></label>
+                <label>Email address<input type="email" name="email" placeholder="you@example.com" autoComplete="email" required /></label>
+              </div>
+              <label>What can I help you with?
+                <select name="inquiry_type" defaultValue="" required>
+                  <option value="" disabled>Select an inquiry</option>
+                  <option>Virtual assistance</option>
+                  <option>GoHighLevel / backend support</option>
+                  <option>Customer support</option>
+                  <option>Administrative support</option>
+                  <option>Other opportunity</option>
+                </select>
+              </label>
+              <label>Your message<textarea name="message" rows="4" placeholder="Share a few details about the role, project, or support you need..." required /></label>
+              <input type="checkbox" name="botcheck" className="hidden" tabIndex="-1" autoComplete="off" />
+              <button className="button button-primary form-submit" type="submit" disabled={isSending}>{isSending ? 'Sending…' : 'Send message'} <Arrow /></button>
+              {formStatus && <p className="form-status" role="status">{formStatus}</p>}
+            </form>
+            <div className="contact-direct"><span>Prefer email?</span> <a href="mailto:katherinejnlavdo@gmail.com">katherinejnlavdo@gmail.com</a><span className="contact-direct-divider">·</span><a href="tel:+639565581018">+63 956 558-1018</a></div>
+          </div>
         </div>
       </section>
 
