@@ -105,6 +105,21 @@ export default function App() {
         </div>
       </section>
 
+      <section className="workspace-showcase" aria-label="Katherine's workspace">
+        <div className="workspace-image-wrap">
+          <img
+            className="workspace-photo"
+            src="/table%20view%202nd.webp"
+            alt="Katherine working at her desk beside a leafy plant"
+            loading="lazy"
+          />
+        </div>
+        <div className="workspace-caption section-wrap">
+          <p className="eyebrow">A LOOK INTO MY WORKSPACE</p>
+          <p className="workspace-caption-line">A thoughtful space for <em>focused, dependable work.</em></p>
+        </div>
+      </section>
+
       <section className="content-section section-wrap" id="about">
         <div className="section-heading">
           <p className="eyebrow">01 / ABOUT ME</p>

@@ -160,3 +160,60 @@ h1 em, h2 em { color: #bd8792; font-weight: 500; }
   .site-footer { padding: 0 19px; }
   .site-footer p { font-size: 8px; }
 }
+
+
+/* Separate workspace photo section — hero remains unchanged */
+.workspace-showcase {
+  width: 100%;
+  background: var(--ivory);
+  padding: 0 0 72px;
+}
+.workspace-image-wrap {
+  width: 100%;
+  height: clamp(430px, 55vw, 690px);
+  overflow: hidden;
+  background: #f4e8e3;
+}
+.workspace-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+.workspace-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding-top: 34px;
+}
+.workspace-caption .eyebrow {
+  margin: 0;
+  white-space: nowrap;
+}
+.workspace-caption-line {
+  margin: 0;
+  color: var(--ink);
+  font: 500 clamp(20px, 2.4vw, 30px)/1.3 'Playfair Display', serif;
+  text-align: right;
+}
+.workspace-caption-line em {
+  color: #bd8792;
+  font-weight: 500;
+}
+@media (max-width: 800px) {
+  .workspace-showcase { padding-bottom: 52px; }
+  .workspace-image-wrap { height: clamp(340px, 68vw, 500px); }
+  .workspace-photo { object-position: center center; }
+  .workspace-caption {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 25px;
+  }
+  .workspace-caption-line { text-align: left; }
+}
+@media (max-width: 480px) {
+  .workspace-image-wrap { height: 390px; }
+}
