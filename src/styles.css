@@ -319,3 +319,20 @@ h1 em, h2 em { color: #bd8792; font-weight: 500; }
   .learning-note { padding: 16px; }
   .learning-note h3 { font-size: 16px; }
 }
+
+
+/* GoHighLevel certification emphasis */
+.certification-note .learning-mark {
+  color: #fff;
+  background: #9d737d;
+}
+.certification-level {
+  display: inline-block;
+  margin: 0 0 7px !important;
+  padding: 4px 9px;
+  color: #75535d !important;
+  background: #f4dde2;
+  font-size: 9px !important;
+  font-weight: 700;
+  letter-spacing: .7px;
+}
