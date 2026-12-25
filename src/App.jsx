@@ -141,7 +141,7 @@ export default function App() {
         </div>
         <div className="about-copy">
           <p className="about-lead">I believe great support is more than completing tasks. It’s about understanding what needs to be done, paying attention to the details, and helping people move forward with confidence.</p>
-          <p>I bring experience in customer communication, GoHighLevel account setup, workflow and funnel creation, A2P registration, hotel reservation management, and technical support. I also use AI tools thoughtfully to support research, organize information, draft and refine content, troubleshoot, and prepare repeatable processes. My approach combines the speed of AI with human review, sound judgment, and attention to detail.</p>
+          <p>I bring experience in customer communication, GoHighLevel account setup, workflow and funnel creation, A2P registration, hotel reservation management, and technical support. I also use AI tools thoughtfully to support research, organize information, draft and refine content, troubleshoot, and prepare repeatable processes. Within GoHighLevel, I keep up with how AI Studio, Agent Studio, AI-powered workflows, Conversation AI, Voice AI, and knowledge bases can support business operations. My approach combines the speed of AI with human review, sound judgment, and attention to detail.</p>
           <div className="about-location"><span className="location-mark">⌖</span><span><strong>Based in</strong><br />Trece Martires, Cavite, Philippines</span></div>
         </div>
       </section>
@@ -153,11 +153,20 @@ export default function App() {
             <p className="heading-aside">A practical mix of platform knowledge, customer care, and operational support.</p>
           </div>
           <div className="skill-grid">
-            <article className="skill-card">
+            <article className="skill-card ghl-skill-card">
               <span className="skill-number">01</span><span className="skill-icon">↗</span>
-              <h3>GoHighLevel<br />& Backend Support</h3>
-              <p>Supporting organized CRM operations and dependable backend execution, with AI as a practical work companion.</p>
-              <ul><li>Agency & sub-account setup</li><li>Workflow and funnel creation</li><li>A2P registration</li><li>AI-assisted research and troubleshooting</li></ul>
+              <h3>GoHighLevel<br />CRM, Automation & AI</h3>
+              <p>Supporting CRM operations and backend processes while understanding how HighLevel’s AI tools can extend automation and customer engagement.</p>
+              <ul>
+                <li>Agency and sub-account setup</li>
+                <li>CRM, pipelines, forms and funnels</li>
+                <li>Workflow creation and automation</li>
+                <li>A2P registration and backend support</li>
+                <li>AI Studio and Agent Studio capabilities</li>
+                <li>AI-powered workflow actions</li>
+                <li>Conversation AI and Voice AI</li>
+                <li>AI knowledge bases and agent support</li>
+              </ul>
             </article>
             <article className="skill-card featured-skill">
               <span className="skill-number">02</span><span className="skill-icon">✳</span>
