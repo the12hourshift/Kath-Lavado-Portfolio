@@ -336,3 +336,7 @@ h1 em, h2 em { color: #bd8792; font-weight: 500; }
   font-weight: 700;
   letter-spacing: .7px;
 }
+
+@media (max-width: 480px) {
+  .skill-grid { grid-template-columns: 1fr; }
+}

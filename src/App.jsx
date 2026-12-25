@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 
 const skills = [
-  'GoHighLevel (GHL)', 'Customer Support', 'Chat Support',
-  'Workflow & Funnel Creation', 'A2P Registration', 'Backend Technical Support',
+  'GoHighLevel (GHL)', 'AI-assisted operations', 'ChatGPT', 'Google Gemini', 'Claude',
+  'Asana', 'ClickUp', 'Project Coordination', 'Workflow & Funnel Creation',
+  'A2P Registration', 'Backend Technical Support', 'Customer Support',
   'Data Entry', 'Graphic Design', 'Email Ticketing', 'Lead Management'
 ];
 
@@ -107,7 +108,7 @@ export default function App() {
           <h1>Thoughtful support.<br /><em>Smoother operations.</em></h1>
           <p className="hero-lede">
             I’m Katherine Joy Lavado, a detail-oriented Virtual Assistant and Customer Support Professional
-            with experience in GoHighLevel operations, backend support, and customer service.
+            with experience in GoHighLevel operations, backend support, customer service, and AI-enabled ways of working.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#experience">Explore my experience <Arrow /></a>
@@ -140,7 +141,7 @@ export default function App() {
         </div>
         <div className="about-copy">
           <p className="about-lead">I believe great support is more than completing tasks. It’s about understanding what needs to be done, paying attention to the details, and helping people move forward with confidence.</p>
-          <p>I bring experience in customer communication, GoHighLevel account setup, workflow and funnel creation, A2P registration, hotel reservation management, and technical support. I’m comfortable working independently or as part of a team, and I value accuracy, efficiency, and continuous learning.</p>
+          <p>I bring experience in customer communication, GoHighLevel account setup, workflow and funnel creation, A2P registration, hotel reservation management, and technical support. I also use AI tools thoughtfully to support research, organize information, draft and refine content, troubleshoot, and prepare repeatable processes. My approach combines the speed of AI with human review, sound judgment, and attention to detail.</p>
           <div className="about-location"><span className="location-mark">⌖</span><span><strong>Based in</strong><br />Trece Martires, Cavite, Philippines</span></div>
         </div>
       </section>
@@ -155,20 +156,26 @@ export default function App() {
             <article className="skill-card">
               <span className="skill-number">01</span><span className="skill-icon">↗</span>
               <h3>GoHighLevel<br />& Backend Support</h3>
-              <p>Helping keep CRM systems organized and business processes running smoothly.</p>
-              <ul><li>Agency & sub-account setup</li><li>Workflow and funnel creation</li><li>A2P registration</li><li>Backend technical support</li></ul>
+              <p>Supporting organized CRM operations and dependable backend execution, with AI as a practical work companion.</p>
+              <ul><li>Agency & sub-account setup</li><li>Workflow and funnel creation</li><li>A2P registration</li><li>AI-assisted research and troubleshooting</li></ul>
             </article>
             <article className="skill-card featured-skill">
               <span className="skill-number">02</span><span className="skill-icon">✳</span>
-              <h3>Customer Care<br />& Communication</h3>
-              <p>Clear, attentive support across customer conversations and service requests.</p>
-              <ul><li>Chat and customer support</li><li>Email ticketing</li><li>Billing inquiry assistance</li><li>Application and product inquiries</li></ul>
+              <h3>AI-Enabled<br />Workflows</h3>
+              <p>Using large language models to work smarter while keeping accuracy, context, and human review at the center.</p>
+              <ul><li>ChatGPT, Google Gemini & Claude</li><li>Research and information synthesis</li><li>Drafting, rewriting & documentation</li><li>Process planning and task support</li></ul>
             </article>
             <article className="skill-card">
               <span className="skill-number">03</span><span className="skill-icon">⌁</span>
-              <h3>Administrative<br />& Lead Operations</h3>
-              <p>Accurate information handling and dependable follow-through on operational tasks.</p>
-              <ul><li>Data entry and record scrubs</li><li>Hotel reservations</li><li>Lead collation and details</li><li>Graphic design</li></ul>
+              <h3>Project<br />Management Tools</h3>
+              <p>Keeping tasks, priorities, updates, and team handoffs visible and organized.</p>
+              <ul><li>Asana project coordination</li><li>ClickUp task and workflow management</li><li>Task tracking and follow-through</li><li>Team updates and documentation</li></ul>
+            </article>
+            <article className="skill-card">
+              <span className="skill-number">04</span><span className="skill-icon">◇</span>
+              <h3>Customer Care<br />& Admin Support</h3>
+              <p>Clear communication, careful information handling, and dependable day-to-day assistance.</p>
+              <ul><li>Chat and customer support</li><li>Email ticketing and inquiries</li><li>Data entry and lead management</li><li>Reservations and record scrubs</li></ul>
             </article>
           </div>
           <div className="skills-strip"><span>ADDITIONAL SKILLS</span><div>{skills.map((skill) => <span className="skill-pill" key={skill}>{skill}</span>)}</div></div>
