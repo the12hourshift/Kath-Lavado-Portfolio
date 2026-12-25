@@ -200,6 +200,16 @@ export default function App() {
           <div className="education-list">
             <article><span>2013 — 2014</span><div><h3>BSBA Major in HRDM</h3><p>Metro Manila College</p></div></article>
             <article><span>2010 — 2012</span><div><h3>BS HRM</h3><p>Bestlink College of the Philippines</p></div></article>
+            <div className="learning-note">
+              <span className="learning-kicker">PROFESSIONAL DEVELOPMENT</span>
+              <div className="learning-note-body">
+                <span className="learning-mark" aria-hidden="true">↗</span>
+                <div>
+                  <h3>GoHighLevel Platform Learning</h3>
+                  <p>Continuously building practical knowledge in CRM management, workflows, funnels, and business operations.</p>
+                </div>
+              </div>
+            </div>
             <div className="language-row"><span>LANGUAGES</span><p>English <i /> Tagalog</p></div>
           </div>
         </div>

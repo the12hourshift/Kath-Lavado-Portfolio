@@ -271,3 +271,51 @@ h1 em, h2 em { color: #bd8792; font-weight: 500; }
   .contact-photo { aspect-ratio: 4 / 3; }
   .contact-direct { line-height: 1.8; }
 }
+
+
+/* Continuous learning feature within education */
+.learning-note {
+  margin: 2px 0 25px;
+  padding: 19px 20px 20px;
+  background: rgba(255, 249, 246, .72);
+  border: 1px solid rgba(214, 184, 140, .48);
+}
+.learning-kicker {
+  display: block;
+  margin-bottom: 13px;
+  color: #9e8188;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.learning-note-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+.learning-mark {
+  display: grid;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  color: #fff;
+  background: #343039;
+  font-size: 15px;
+}
+.learning-note h3 {
+  margin: 1px 0 6px;
+  color: #343039;
+  font: 500 17px 'Playfair Display', serif;
+}
+.learning-note p {
+  max-width: 390px;
+  margin: 0;
+  color: #82777e;
+  font-size: 10px;
+  line-height: 1.8;
+}
+@media (max-width: 480px) {
+  .learning-note { padding: 16px; }
+  .learning-note h3 { font-size: 16px; }
+}
